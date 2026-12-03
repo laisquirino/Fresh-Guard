@@ -3,10 +3,6 @@
 **Sistema IoT de baixo custo que avisa quando carnes, peixes e laticínios começam a estragar, detectando a amônia liberada pelo alimento.**
 
 
-## 💡 O problema
-
-Cerca de um terço dos alimentos produzidos no mundo é desperdiçado. Em casa, a decisão de comer ou jogar fora costuma depender só da validade, da aparência e do cheiro, que nem sempre mostram o estado real do alimento, principalmente depois que a embalagem é aberta.
-
 ##  Como funciona
 
 Quando um alimento rico em proteína começa a estragar, as bactérias liberam **amônia (NH₃)**, um gás que pode ser detectado antes de o cheiro ficar forte. O Fresh Guard mede esse gás a cada 2 segundos e classifica o alimento:
